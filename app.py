@@ -21,7 +21,7 @@ app = Flask(__name__)
 CORS(app)
 
 # ── Config ──────────────────────────────────────────────
-CONFIG_FILE = "jarvis_config.json"
+CONFIG_FILE = "/tmp/jarvis_config.json"
 
 def load_config():
     if os.path.exists(CONFIG_FILE):
